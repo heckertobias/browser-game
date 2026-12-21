@@ -39,12 +39,14 @@ Erst beginnen, wenn 017 umgesetzt ist.
   Startmarkierung) und `game`-Test (Karte aus dem `Welcome` landet in den Render-Optionen).
 
 ## Tests / Prüfung
-- [ ] **T9**: Manuelle Prüfung in der Testumgebung (PC mit DPR 1, 1,25 und 2, Handy hochkant/quer, zwei Geräte):
+- [x] **T9**: Manuelle Prüfung in der Testumgebung (PC mit DPR 1, 1,25 und 2, Handy hochkant/quer, zwei Geräte):
   - Boden statt Gitter: Gras mit Varianten, Wegekreuz durch den Start, Weg zum See, See, Bergrand
   - beim Laufen keine Säume oder Linien zwischen Kacheln, scharf
   - an den Kartenrand und darüber hinaus laufen: Berge gehen weiter, nie leere Fläche
   - Startmarkierung gut sichtbar und klar als Testhilfe erkennbar
   - zwei Geräte am selben Ort sehen denselben Boden, auch nach Server-Neustart
   - mit 017: Bild bleibt flüssig (sonst Block-Cache laut Risiken)
+
+  Ergebnis (RC `v0.15.0-rc.1`): Boden von Tobias abgenommen; die Punkte oben sind nicht einzeln protokolliert.
 
   Danach alle AKs abhaken, Spec-Status auf `umgesetzt`, Roadmap aktualisieren.
