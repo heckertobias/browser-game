@@ -198,3 +198,12 @@ Details und Begründung: [ADR 0002](docs/decisions/0002-repo-und-ci-cd.md), [ADR
 - Issues und Pull Requests können nur Collaborators eröffnen.
 - Dependabot-Updates laufen als PR durch die CI; Patch- und Minor-Updates werden automatisch gemergt, Updates ohne wirksamen Cooldown (z. B. Digests) erst nach 7 Tagen (Label `wartet-7-tage`), Sicherheitsupdates (außer Major) sofort.
 - Sicherheitslücken bitte vertraulich melden: [SECURITY.md](SECURITY.md)
+
+## Lizenz
+
+Der Code steht unter der [GNU AGPL v3.0](LICENSE), © 2026 Tobias Hecker. Wer eine veränderte Fassung übers Netz
+anbietet, MUSS deren Quellcode den Nutzern zugänglich machen.
+
+Ausgenommen sind die Grafiken mit `CC0 1.0` in [`client/src/assets/LICENSES.md`](client/src/assets/LICENSES.md), z. B.
+die Figuren aus dem Asset-Pack [Ninja Adventure](https://pixel-boy.itch.io/ninja-adventure-asset-pack): Sie bleiben
+gemeinfrei (CC0). Für Pakete aus npm und NuGet gelten deren eigene Lizenzen.
